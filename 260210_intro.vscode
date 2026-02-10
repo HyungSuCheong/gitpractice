@@ -7,3 +7,17 @@ rm *.html = remove everything with .html
 # 아래는 일단 아무렇게나 적어도 됨
 git config --global user.name '내이름'
 git config --global user.email '내이@메일.com'
+
+# git intro:
+…or create a new repository on the command line
+echo "# gitpractice" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/HyungSuCheong/gitpractice.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/HyungSuCheong/gitpractice.git
+git branch -M main
+git push -u origin main
