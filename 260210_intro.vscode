@@ -1,0 +1,9 @@
+install git-> https://github.com/HyungSuCheong?tab=repositories
+
+
+rm *.html = remove everything with .html
+
+
+# 아래는 일단 아무렇게나 적어도 됨
+git config --global user.name '내이름'
+git config --global user.email '내이@메일.com'
